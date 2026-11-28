@@ -1,6 +1,6 @@
 cask "discmate" do
-  version "0.5.0"
-  sha256 "6a4a13174a4c759f321516792769cdca21e84a2374562b4947430fb85273656e"
+  version "0.5.1"
+  sha256 "ecc07b2643f4157c8e2732d80e16f4702dd6abb6fed782edd72d3cc89dbe3b34"
 
   url "https://github.com/loprx/discmate/releases/download/v#{version}/DiscMate-v#{version}-macos-arm64.zip"
   name "DiscMate"
